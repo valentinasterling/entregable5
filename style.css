@@ -8,7 +8,7 @@
   --popover-bg: #fff; /* Fondo blanco para el popover */
 }
 
-/* Estilo general (Cód. 1) y compensación por navbar fijo (Cód. 2) */
+/* Estilo general (Cód. 1) y compensación por navbar fijo (Cód. 2) */apoyo
 body {
   font-family: "Alan Sans", sans-serif;
   line-height: 1.6;
@@ -237,7 +237,7 @@ nav.fixed-top {
   /* Usar la imagen de fondo con overlay */
   background: 
     linear-gradient(rgba(92, 103, 125, 0.6), rgba(92, 103, 125, 0.7)), 
-    url('../IMG/Trabajo.jpg') no-repeat center center/cover; /* Asegúrate de que esta ruta sea correcta si usas una imagen */
+    url('../Trabajo.jpg') no-repeat center center/cover; /* Asegúrate de que esta ruta sea correcta si usas una imagen */
   display: flex;
   justify-content: center;
   align-items: center;
@@ -389,7 +389,7 @@ nav.fixed-top {
   /* CAMBIA 'ruta/a/tu/imagen.jpg' por la ruta real, p. ej.: '../img/esperanza.jpg' */
   background: 
     linear-gradient(rgba(92, 103, 125, 0.4), rgba(92, 103, 125, 0.6)), /* Overlay oscuro (opcional, para contraste) */
-    url('../img/apoyo.png') no-repeat center center/cover; /* RUTA DE LA IMAGEN */
+    url('../apoyo.png') no-repeat center center/cover; /* RUTA DE LA IMAGEN */
   
   height: 350px;
   border-radius: 8px;
